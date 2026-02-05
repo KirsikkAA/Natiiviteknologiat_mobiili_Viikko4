@@ -50,12 +50,15 @@ Tässä sovelluksessa on kaksi reittiä/routes. Käyttäjä voi siirtyä näkymi
 - Calendar -> kalenterinäkymä
 
 #
-- Miten MVVM ja navigointi yhdistyvät (yksi ViewModel kahdelle screenille).
+Molemmat screenit käyttävät samaa TaskViewModelia, navHostin avulla, joten viewModelia ei luoda uudelleen navigoinnin yhteydessä.
+<br>
 
-- Miten ViewModelin tila jaetaan kummankin ruudun välillä.
+Molemmat screenit kuuntelevat samaa tilaa StateFlow + collectAsState() avulla. Kun taskiä muokataaan yhdessä screenissä, muutos tulee myös näkyviin toiseen.
 
 #
-- Miten CalendarScreen on toteutettu (miten tehtävät ryhmitellään / esitetään kalenterimaisesti).
+Kalenteri näytetään aikajärjestyksessä dueDate()-arvon mukaisesti. Päivämäärä on otsikko, jonka alla on kyseiseen päivään sopivat taskit. Kun taskia painetaan, editointi dialogi ilmestyy. Jos DueDate päiväksi kirjoittaa sanan/numeron, jota lista ei ymmärrä, menee kyseinen taski listan viimeiseksi.
+<br>
+
 - Miten AlertDialog hoitaa addTask ja editTask.
 
 <h></h>
