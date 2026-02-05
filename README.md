@@ -63,6 +63,6 @@ AlertDialogia käytetään sekä addTaskissa että editTaskissä.
 - AddTask avautuu painamalla "Add Task" nappia
 - EditTask avautuu painamalla olemassa olevaa taskiä joko tehtävälistassa tai kalenterissa<br>
 
-AlertDialogissa taskia voi muokata ja tallentaa tehdyt muutokset, poistaa sekä peruuttaa ilman muutoksia
+AlertDialogissa taskia voi muokata ja tallentaa tehdyt muutokset, poistaa sekä peruuttaa ilman muutoksia.
 
-<h>Tuleva linkki</h>
+<h>[Linkki videoon](https://youtu.be/AefCTx4tn6I)</h>
