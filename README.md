@@ -50,7 +50,7 @@ Tässä sovelluksessa on kaksi reittiä/routes. Käyttäjä voi siirtyä näkymi
 - Calendar -> kalenterinäkymä
 
 #
-Molemmat screenit käyttävät samaa TaskViewModelia, navHostin avulla, joten viewModelia ei luoda uudelleen navigoinnin yhteydessä.
+Molemmat screenit käyttävät samaa TaskViewModelia navHostin avulla, joten viewModelia ei luoda uudelleen navigoinnin yhteydessä.
 <br>
 
 Molemmat screenit kuuntelevat samaa tilaa StateFlow + collectAsState() avulla. Kun taskiä muokataaan yhdessä screenissä, muutos tulee myös näkyviin toiseen.
@@ -59,6 +59,10 @@ Molemmat screenit kuuntelevat samaa tilaa StateFlow + collectAsState() avulla. K
 Kalenteri näytetään aikajärjestyksessä dueDate()-arvon mukaisesti. Päivämäärä on otsikko, jonka alla on kyseiseen päivään sopivat taskit. Kun taskia painetaan, editointi dialogi ilmestyy. Jos DueDate päiväksi kirjoittaa sanan/numeron, jota lista ei ymmärrä, menee kyseinen taski listan viimeiseksi.
 <br>
 
-- Miten AlertDialog hoitaa addTask ja editTask.
+AlertDialogia käytetään sekä addTaskissa että editTaskissä.
+- AddTask avautuu painamalla "Add Task" nappia
+- EditTask avautuu painamalla olemassa olevaa taskiä joko tehtävälistassa tai kalenterissa<br>
 
-<h></h>
+AlertDialogissa taskia voi muokata ja tallentaa tehdyt muutokset, poistaa sekä peruuttaa ilman muutoksia
+
+<h>Tuleva linkki</h>
