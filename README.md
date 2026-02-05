@@ -38,20 +38,24 @@
 <h>StateFlow on tapa hallita sovelluksen tilaa reaktiivisesti. Se ilmoittaa käyttöliittymälle automaattisesti, kun tila muuttuu. Compose-sovelluksissa tämä mahdollistaa UI:n automaattisen päivittymisen ViewModelin tilan perusteella. Compose käyttää collectAsState()-funktiota kuunnellakseen StateFlow-tilaa </h>
 
 #### Navigointi
-<h>
-  
 #
-- Mitä tarkoittaa navigointi Jetpack Composessa.
-- Mitä ovat NavHost ja NavController.
-- Miten sovelluksesi navigaatiorakenne on toteutettu (Home ↔ Calendar).
+Navigointi JetPack Composessa tarkoittaa siirtymistä eri Composable funktioiden välillä. Navigaatio toimii koodissa reittien eli routes avulla.
+<br>
+
+NavController hoitaa navigoinnin ohjaamisen esim. navigate ja back. NavHost määrittelee sovelluksen näkymät ja mikä näkymä avataan ensin.
+<br>
+
+Tässä sovelluksessa on kaksi reittiä/routes. Käyttäjä voi siirtyä näkymien välillä TopAppBarissa olevalla painikkeella.
+- Home -> tehtävälista/etusivu
+- Calendar -> kalenterinäkymä
 
 #
 - Miten MVVM ja navigointi yhdistyvät (yksi ViewModel kahdelle screenille).
+
 - Miten ViewModelin tila jaetaan kummankin ruudun välillä.
 
 #
 - Miten CalendarScreen on toteutettu (miten tehtävät ryhmitellään / esitetään kalenterimaisesti).
 - Miten AlertDialog hoitaa addTask ja editTask.
-</h>
 
 <h></h>
